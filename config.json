@@ -1,26 +1,26 @@
 {
-  "serverName": "Sector10 WL",
-  "description": "You are currently connecting to Sector10. Please follow the rules & have fun!",
-  "discordUrl": "https://discord.gg/sector10wl",
-  "tebexUrl": "https://sector10-wl.tebex.io/",
+  "serverName": "Rnn:Fivem",
+  "description": "Rnn:Fivem The Five Boroughs Inspired Loading Screen!",
+  "discordUrl": "https://discord.gg/pSD8mb5wKW",
+  "tebexUrl": "Your Url Here",
 
   "discordCard": {
     "title": "DISCORD SERVER",
-    "description": "Please make sure you are in our official discord server.",
-    "url": "https://discord.gg/sector10wl"
+    "description": "Rnn:Fivem The Five Boroughs Inspired Loading Screen!",
+    "url": "https://discord.gg/pSD8mb5wKW"
   },
 
   "team": [
     {
-      "name": "BIG JAKE",
-      "role": "Owner",
-      "avatar": "https://cdn.discordapp.com/avatars/804363149997899781/87c8e2e84e0b9dfea73b57acb69bbfa6.webp?size=1024"
+      "name": "Rnn",
+      "role": "Founder",
+      "avatar": "https://cdn.discordapp.com/attachments/1248055512411406387/1510423511339106385/Rnn.png?ex=6a240343&is=6a22b1c3&hm=bd6804b2ba068c15360facbd0352d48aba6f04aee42267f349073a12342e48a2&"
     }
   ],
 
   "rules": [
-    "No Hacking/Cheating or threatening to do so",
-    "No MetaGaming",
+    "Your Rule's Here",
+    "Your Rule's Here",
     "Your Rule's Here",
     "Your Rule's Here",
     "Your Rule's Here"
@@ -36,39 +36,39 @@
   "music": [
 
         {
-      "title": "Dark Thoughts",
-      "artist": "Lil Tecca",
-      "cover": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTTrQuNR-Mrhr0l0Fs9XBmMzHt7cZBIqRNYomXcW7OVNw&s=10",
-      "src": "https://r2.fivemanage.com/Cbbn0qPsTiArLwKLExWBs/LilTecca-DarkThoughts(OfficialVideo)-LilTecca(1080ph264youtube).mp4"
+      "title": "Sweater Weather",
+      "artist": "Bloodhound Q50",
+      "cover": "https://cdn.discordapp.com/attachments/1248055512411406387/1512068642110705844/image.png?ex=6a2410a9&is=6a22bf29&hm=0a454bb2cb638c5bb9a5167291c1c58f30b1a2656ab1f97872ab3c4798779eba&",
+      "src": "https://cdn.discordapp.com/attachments/1248055512411406387/1512557330607112262/videoplayback.mp4?ex=6a248649&is=6a2334c9&hm=89386772a6a8855a649d43c1db765d77ec058a5f802cf394d117989d696da845&"
     },
 
     
     {
-      "title": "Keep It P",
-      "artist": "EthoSuave",
-      "cover": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxiiUJdZtJzGLZs8VlNXf1HTxwcAGOPfa9Te83tCOf1A&s=10",
-      "src": "https://r2.fivemanage.com/Cbbn0qPsTiArLwKLExWBs/EthoSuave-KeepItP(OfficialMusicVideo)ShotByjwettshotthis-EthoSuave(1080ph264youtube).mp4"
+      "title": "All Roads",
+      "artist": "TyBando",
+      "cover": "https://cdn.discordapp.com/attachments/1248055512411406387/1512579619314729091/image.png?ex=6a249b0b&is=6a23498b&hm=92c838299a4eb76eefb6c98ca8b652314b2687dea168a1fe4724ff11b856db0c&",
+      "src": "https://cdn.discordapp.com/attachments/1248055512411406387/1512581852911632445/TyBando_-_All_Roads_Official_Music_Vide....mp4?ex=6a249d20&is=6a234ba0&hm=0f3ce991ce49372945b559c4dae7d905d172ddc150ad34078e7aeebd59c3bb3f&"
     },
 
     {
-      "title": "Dont Trip",
-      "artist": "Jo Bandz x Nas EBK x Set Da Trend",
-      "cover": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSM2wrYhyvXFKKf7OkCWylWcZhRL6DScwnX2zUwrp4C3g&s=10",
-      "src": "https://r2.fivemanage.com/Cbbn0qPsTiArLwKLExWBs/JoBandzxNasEBKxSetDaTrend-DontTrip(ShotbyKLOVizionz)-RapsHustles(1080ph264youtube).mp4"
+      "title": "Super Slime",
+      "artist": "Fully Chop",
+      "cover": "https://cdn.discordapp.com/attachments/1248055512411406387/1512586043424116736/image.png?ex=6a24a107&is=6a234f87&hm=6571e9114370cb8d8fafa7bbff895800c02f6e1ac6159b484e46882aac853a35&",
+      "src": "https://cdn.discordapp.com/attachments/1248055512411406387/1512586824143343667/FullyChop_-_Super_Slime_Official_Vide....mp4?ex=6a24a1c1&is=6a235041&hm=ecc75681ee597daf38966ca1efe5fae3836cba94da0da6f9958da5a024e44285&"
     },
 
     {
-      "title": "She Bugging",
-      "artist": "Khantrast",
-      "cover": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRVkx9anXFA34XRhgjNnx_qyNMzeZ8N8fCCgw3FtQ10Vg&s=10",
-      "src": "https://r2.fivemanage.com/Cbbn0qPsTiArLwKLExWBs/Khantrast-SheBugging(OfficialMusicVideo)-Khantrast(1080ph264youtube).mp4"
+      "title": "On Deck",
+      "artist": "VonOff1700",
+      "cover": "https://cdn.discordapp.com/attachments/1248055512411406387/1512586440024789213/image.png?ex=6a24a165&is=6a234fe5&hm=5a2ec6c2fa58c17b1824bf877561ca57e6cff6d1af424ced635fc60fd59fe0fe&",
+      "src": "https://cdn.discordapp.com/attachments/1248055512411406387/1512586824764231812/VonOff1700_-_On_DeckOfficial_Video_Sh....mp4?ex=6a24a1c1&is=6a235041&hm=edc7618e62c9c043420324c7d226cee74960b7e2b400a91d09dbb31b0b4a6d60&"
     },
 
     {
-      "title": "NDOTZ",
-      "artist": "Embrace It",
-      "cover": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSA_uUxQ4QHsZijBV11uRnsrNKf_iOpcsgtP4l8uLSBrA&s=10",
-      "src": "https://r2.fivemanage.com/Cbbn0qPsTiArLwKLExWBs/NDOTZ-EmbraceIt(OfficialMusicVideo)-NDOTZ(1080ph264youtube).mp4"
+      "title": "Fire In The Booth - PT2",
+      "artist": "Northside Benji",
+      "cover": "https://cdn.discordapp.com/attachments/1248055512411406387/1512581900609388564/I_sTCtTrGnI-HD.jpg?ex=6a249d2b&is=6a234bab&hm=9317a2068346cfdb4ce3f018b66a887f07e6ab7f721a7605a1e15e6c7a511bbe&",
+      "src": "https://cdn.discordapp.com/attachments/1248055512411406387/1512581749157269574/NorthSideBenji_-_Fire_In_The_Booth_pt2.mp4?ex=6a249d07&is=6a234b87&hm=75a54eb9e2e3df242befdbd7dbbac68da0765f466ade6ac56431821d83bffee3&"
     },
 
     {
